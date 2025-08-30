@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+    <header>
+        <h1>Welcome to Grand Hotel</h1>
+        <p>Welcome to your home away from home! Book your stay with us today.</p>
+    </header>
+    <section>
+        <h2>About Our Hotel</h2>
+        <p> Whether you are traveling for business or leisure, we ensure your comfort and satisfaction.</p>
+        <h3>Features:</h3>
+        <ul>
+
+            <li>24/7 Room Service</li>
+            <li>Free Wi-Fi</li>
+            <li>Swimming Pool & GYM</li>
+            <li>Luxury Dinner</li>
+        </ul>
+    </section>
+    <section>
+        <h2>Book your stay</h2>
+        <form>
+            <label for="fullname">Full Name:</label><br>
+            <input type="text" id="fullname" name="fullname"><br><br>
+
+            <label>Email Address:</label><br>
+            <input type="email" id="email" name="email"><br><br>
+            <label >Check-in Date:</label><br>
+            <input type="date" id="checkin" name="checkin"><br><br>
+            <label >Check-out Date:</label><br>
+            <input type="date" id="checkout" name="checkout" ><br><br>
+
+            <label >Room Type:</label>
+            <select >
+                <option >Single Room</option>
+                <option>Double Room</option>
+                <option>Suite</option>
+            </select><br><br>
+
+            <label >Number of Guests:</label>
+            <input type="number"><br><br>
+            <label >Special Requests:</label><br>
+            <textarea placeholder="Any Special Requests..." rows="4" cols="40"></textarea><br><br>
+            <p>Payment Method:</p>
+            <input type="radio" >
+            <label >Credit Card</label><br>
+            <input type="radio" >
+            <label >PayPal</label><br><br>
+            <input type="checkbox" id="terms" name="terms" required>
+            <label for="terms">I agree to the Terms and Conditions</label><br><br>
+            <button type="submit">Submit Booking</button>
+            <button type="reset">Clear Form</button>
+        </form>
+    </section>
+</body>
+
+</html>
